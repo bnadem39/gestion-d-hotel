@@ -1,0 +1,5 @@
+* { -fx-font-family: "Segoe UI", sans-serif; }
+.root { -fx-background-color: linear-gradient(to bottom, #0f172a, #1e293b); }
+.list-view { -fx-background-color: transparent; -fx-text-fill: #e2e8f0; }
+.text-field, .date-picker { -fx-background-color: rgba(30,58,138,0.6); -fx-text-fill: #e2e8f0; -fx-background-radius: 8; -fx-prompt-text-fill: #94a3b8; }
+.button { -fx-background-color: linear-gradient(to right, #38bdf8, #22d3ee); -fx-text-fill: #0f172a; -fx-background-radius: 8; }
